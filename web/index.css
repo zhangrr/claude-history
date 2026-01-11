@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-mono/GeistMono-Regular.woff2")
+    format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-mono/GeistMono-Medium.woff2")
+    format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-mono/GeistMono-SemiBold.woff2")
+    format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* Modern Light Theme (Apple/Vercel inspired) */
+  --bg-primary: #ffffff;
+  --bg-secondary: #fbfbfd; /* Lighter sidebar background */
+  --bg-tertiary: #ffffff;
+  --bg-elevated: #ffffff;
+
+  /* System Colors */
+  --system-blue: #007aff;
+  --system-green: #28a745;
+  --system-indigo: #5856d6;
+  --system-orange: #ff9500;
+  --system-pink: #ff2d55;
+  --system-purple: #af52de;
+  --system-red: #dc3545;
+  --system-teal: #5ac8fa;
+  --system-yellow: #ffcc00;
+
+  /* Accent Colors */
+  --accent: #007aff;
+  --accent-solid: #007aff;
+  --accent-solid-hover: #005bb5;
+  --accent-soft: rgba(0, 122, 255, 0.08);
+  --accent-ring: rgba(0, 122, 255, 0.25);
+
+  /* Grays - Refined for better light mode contrast */
+  --system-gray: #86868b;
+  --system-gray2: #9a9a9e;
+  --system-gray3: #bcbcbe;
+  --system-gray4: #d2d2d7;
+  --system-gray5: #e8e8ed;
+  --system-gray6: #f5f5f7;
+
+  /* Text Colors - Increased contrast */
+  --label-primary: #1d1d1f;
+  --label-secondary: #424245; /* Darker than before */
+  --label-tertiary: #6e6e73;  /* Darker than before */
+
+  /* Separators & Borders */
+  --separator: rgba(0, 0, 0, 0.1);
+  --border-subtle: rgba(0, 0, 0, 0.06);
+
+  /* Fills */
+  --fill-primary: rgba(120, 120, 128, 0.08);
+  --fill-secondary: rgba(120, 120, 128, 0.16);
+  --fill-tertiary: rgba(118, 118, 128, 0.12);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.08);
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-2xl: 22px;
+  --radius-full: 9999px;
+
+  /* Backdrop */
+  --backdrop-blur: blur(20px) saturate(180%);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Geist Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo,
+    Consolas, monospace;
+  background: var(--bg-primary);
+  color: var(--label-primary);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--system-gray4) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--system-gray4);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--system-gray3);
+}
+
+pre {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  overflow-x: auto;
+  border: 1px solid var(--separator);
+  color: var(--label-primary);
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  font-size: 0.875rem;
+  color: var(--label-primary);
+}
+
+select option {
+  background: var(--bg-primary);
+  color: var(--label-primary);
+}
